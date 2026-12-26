@@ -19,12 +19,13 @@ h3 { margin: 28px 0 0; }
 <a href="#fr">Français</a></nav>
 <section id="en" lang="en">
 <h2>Content analysis: Privacy policy</h2>
-<p>Updated December 23, 2026</p>
+<p>Updated December 26, 2026</p>
 <h3>In short</h3>
-<p>The extension helps you decide whether a page is worth reading. To do that it sends the page text to an AI service, but only after you agree and only when you click the icon or a button.</p>
+<p>The extension helps you decide whether a page is worth reading. To do that it sends the page text to an AI service, but only after you agree and only when you click the icon or a button. There is one exception: scoring posts in social media, which you turn on yourself.</p>
 <p>The extension has no server of its own. The developer does not receive your data.</p>
 <h3>What is sent and where</h3>
 <p>OpenRouter (openrouter.ai): the title and text of the page, video or PDF, your answers from “About me”, the metric questions and your OpenRouter key. For key points and chat, also your questions and the conversation. When the verdict is “Skim the key points”, key points are requested right after the score; you can turn this off in Settings. OpenRouter passes the text to the companies whose servers run the chosen model.</p>
+<p>LinkedIn and X posts, only if you turn on “Score posts in social media” and let Chrome access the site: the text of a post visible on the screen and of the next two posts after it goes to OpenRouter by itself, without a click, together with your answers from “About me”, the metric questions and your OpenRouter key. The author’s name, comments and your account data are not sent. The extension sends nothing to the social network itself.</p>
 <p>Ollama Cloud (ollama.com), only if you choose this service: the same data for key points, chat and scoring of long materials, and your Ollama key.</p>
 <p>youtube-transcript.io, only if you choose this method: the video ID and your key for this service.</p>
 <p>YouTube: when the transcript is taken without a key, the open video page itself requests it.</p>
@@ -34,6 +35,7 @@ h3 { margin: 28px 0 0; }
 <p>Requests to these services use HTTPS. How they keep the data they receive is described in their own policies.</p>
 <h3>What stays in the browser</h3>
 <p>Page text, scores, key points and conversations are kept for 5 days. After that they are deleted the next time Chrome starts or you open the extension window.</p>
+<p>Scores of posts are kept until Chrome is closed. The texts of posts are not saved.</p>
 <p>Settings, “About me”, the answer log and examples are kept until you delete them.</p>
 <p>Keys are stored encrypted. Each key is sent only to its own service.</p>
 <p>If you remove the extension, Chrome deletes all of this data.</p>
@@ -41,18 +43,19 @@ h3 { margin: 28px 0 0; }
 <p>Only to score the material, make key points and answer in the chat. The data is not sold and is not used for advertising or credit decisions. The developer does not read it and has no way to.</p>
 <p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
 <h3>How to opt out</h3>
-<p>Without your consent the extension reads and sends nothing. To stop sending, stop clicking the icon or remove the extension. If the data or the list of services changes, the extension asks for consent again.</p>
+<p>Without your consent the extension reads and sends nothing. To stop sending, turn off post scoring if you turned it on, and stop clicking the icon or remove the extension. If the data or the list of services changes, the extension asks for consent again.</p>
 <h3>Questions</h3>
 <p>Write to us in the Support tab of the extension’s page in the Chrome Web Store.</p>
 </section>
 <section id="ru" lang="ru">
 <h2>Анализ контента: Политика конфиденциальности</h2>
-<p>Обновлено 23 декабря 2026 года</p>
+<p>Обновлено 26 декабря 2026 года</p>
 <h3>Коротко</h3>
-<p>Расширение помогает решить, стоит ли читать страницу. Для этого оно отправляет её текст в сервис ИИ, но только после вашего согласия и только когда вы нажали на значок или кнопку.</p>
+<p>Расширение помогает решить, стоит ли читать страницу. Для этого оно отправляет её текст в сервис ИИ, но только после вашего согласия и только когда вы нажали на значок или кнопку. Исключение одно: оценка постов в соцсетях, которую вы включаете сами.</p>
 <p>У расширения нет своего сервера. Разработчик не получает ваши данные.</p>
 <h3>Что и куда отправляется</h3>
 <p>OpenRouter (openrouter.ai): заголовок и текст страницы, видео или PDF, ваши ответы из «Обо мне», вопросы метрик и ваш ключ OpenRouter. Для тезисов и чата также ваши вопросы и переписка. Если вердикт «Пробежать тезисы», тезисы запрашиваются сразу после оценки; это можно выключить в «Настройках». OpenRouter передаёт текст компаниям, на серверах которых работает выбранная модель.</p>
+<p>Посты LinkedIn и X, только если вы включили «Оценивать посты в соцсетях» и разрешили Chrome доступ к сайту: текст поста, который виден на экране, и двух следующих за ним уходит в OpenRouter сам, без нажатия, вместе с ответами из «Обо мне», вопросами метрик и ключом OpenRouter. Имя автора, комментарии и ваши данные из соцсети не отправляются. Самой соцсети расширение ничего не отправляет.</p>
 <p>Ollama Cloud (ollama.com), только если вы выбрали этот сервис: те же данные для тезисов, чата и оценки длинных материалов, а также ваш ключ Ollama.</p>
 <p>youtube-transcript.io, только если вы выбрали этот способ: номер ролика и ваш ключ этого сервиса.</p>
 <p>YouTube: если расшифровка берётся без ключа, её запрашивает сама открытая страница ролика.</p>
@@ -62,6 +65,7 @@ h3 { margin: 28px 0 0; }
 <p>Запросы к этим сервисам идут по HTTPS. Как они хранят полученные данные, описано в их собственных политиках.</p>
 <h3>Что остаётся в браузере</h3>
 <p>Текст страницы, оценки, тезисы и переписка хранятся 5 дней. После этого они удаляются при следующем запуске Chrome или открытии окна расширения.</p>
+<p>Оценки постов хранятся, пока Chrome не закрыт. Тексты постов расширение не сохраняет.</p>
 <p>Настройки, «Обо мне», журнал ответов и примеры хранятся, пока вы их не удалите.</p>
 <p>Ключи хранятся в зашифрованном виде. Каждый ключ отправляется только своему сервису.</p>
 <p>Если удалить расширение, Chrome удалит все эти данные.</p>
@@ -69,18 +73,19 @@ h3 { margin: 28px 0 0; }
 <p>Только для оценки материала, тезисов и ответов в чате. Данные не продаются, не используются для рекламы и для решений о кредитах. Разработчик не читает их и не может прочитать.</p>
 <p>Использование информации, полученной от API Google, соответствует Политике Chrome Web Store в отношении данных пользователей, включая требования об ограниченном использовании.</p>
 <h3>Как отказаться</h3>
-<p>Без согласия расширение ничего не читает и не отправляет. Чтобы прекратить отправку, перестаньте нажимать на значок или удалите расширение. Если состав данных или список сервисов изменится, расширение спросит согласие снова.</p>
+<p>Без согласия расширение ничего не читает и не отправляет. Чтобы прекратить отправку, выключите оценку постов, если включали её, и перестаньте нажимать на значок или удалите расширение. Если состав данных или список сервисов изменится, расширение спросит согласие снова.</p>
 <h3>Вопросы</h3>
 <p>Напишите на вкладке «Поддержка» на странице расширения в Chrome Web Store.</p>
 </section>
 <section id="zh_CN" lang="zh-CN">
 <h2>内容分析: 隐私政策</h2>
-<p>更新日期：2026年12月23日</p>
+<p>更新日期：2026年12月26日</p>
 <h3>简要说明</h3>
-<p>本扩展帮助您判断一个页面是否值得阅读。为此，它会把页面文本发送给 AI 服务，但仅在您同意之后，并且仅在您点击图标或按钮时发送。</p>
+<p>本扩展帮助您判断一个页面是否值得阅读。为此，它会把页面文本发送给 AI 服务，但仅在您同意之后，并且仅在您点击图标或按钮时发送。唯一的例外是由您自行开启的社交媒体帖子评分。</p>
 <p>本扩展没有自己的服务器。开发者不会收到您的数据。</p>
 <h3>发送哪些数据，发送到哪里</h3>
 <p>OpenRouter（openrouter.ai）：页面、视频或 PDF 的标题和文本，您在“关于我”中的回答，各项指标的问题，以及您的 OpenRouter 密钥。使用要点和聊天时，还包括您的问题和对话。结论为“浏览要点”时，会在评分后立即请求要点；您可以在“设置”中关闭此功能。OpenRouter 会把文本转交给运行所选模型的公司。</p>
+<p>LinkedIn 和 X 的帖子，仅在您开启“为社交媒体帖子评分”并允许 Chrome 访问该网站时：屏幕上可见帖子及其后两个帖子的文本会自动发送到 OpenRouter，无需点击，同时发送您在“关于我”中的回答、各项指标的问题和您的 OpenRouter 密钥。不会发送作者姓名、评论和您的账号数据。扩展不会向社交网站本身发送任何内容。</p>
 <p>Ollama Cloud（ollama.com），仅在您选择此服务时：用于要点、聊天和长材料评分的相同数据，以及您的 Ollama 密钥。</p>
 <p>youtube-transcript.io，仅在您选择此方式时：视频编号和您在该服务的密钥。</p>
 <p>YouTube：不使用密钥获取字幕时，由已打开的视频页面自行请求。</p>
@@ -90,6 +95,7 @@ h3 { margin: 28px 0 0; }
 <p>对这些服务的请求均使用 HTTPS。它们如何保存收到的数据，请参阅它们各自的政策。</p>
 <h3>哪些数据保留在浏览器中</h3>
 <p>页面文本、评分、要点和对话保存 5 天。之后，在下次启动 Chrome 或打开扩展窗口时删除。</p>
+<p>帖子评分保存到 Chrome 关闭为止。扩展不保存帖子文本。</p>
 <p>设置、“关于我”、回答记录和示例会一直保存，直到您将其删除。</p>
 <p>密钥以加密形式保存。每个密钥只发送给对应的服务。</p>
 <p>如果您移除本扩展，Chrome 会删除上述所有数据。</p>
@@ -97,18 +103,19 @@ h3 { margin: 28px 0 0; }
 <p>仅用于为材料评分、生成要点和在聊天中回答。数据不会被出售，也不会用于广告或信贷决策。开发者不会读取这些数据，也无法读取。</p>
 <p>从 Google API 获得的信息的使用将遵守 Chrome Web Store 用户数据政策，包括有限使用要求。</p>
 <h3>如何拒绝</h3>
-<p>未经您同意，扩展不会读取或发送任何内容。若要停止发送，请不再点击图标或移除扩展。如果数据内容或服务列表发生变化，扩展会再次征求您的同意。</p>
+<p>未经您同意，扩展不会读取或发送任何内容。若要停止发送，请关闭帖子评分（如已开启），并不再点击图标，或移除扩展。如果数据内容或服务列表发生变化，扩展会再次征求您的同意。</p>
 <h3>问题</h3>
 <p>请在 Chrome Web Store 中本扩展页面的“支持”标签页留言。</p>
 </section>
 <section id="es" lang="es">
 <h2>Análisis de contenido: Política de privacidad</h2>
-<p>Actualizado el 23 de diciembre de 2026</p>
+<p>Actualizado el 26 de diciembre de 2026</p>
 <h3>En resumen</h3>
-<p>La extensión te ayuda a decidir si vale la pena leer una página. Para ello envía el texto de la página a un servicio de IA, pero solo después de que aceptes y solo cuando pulsas el icono o un botón.</p>
+<p>La extensión te ayuda a decidir si vale la pena leer una página. Para ello envía el texto de la página a un servicio de IA, pero solo después de que aceptes y solo cuando pulsas el icono o un botón. Hay una excepción: la puntuación de publicaciones en redes sociales, que activas tú.</p>
 <p>La extensión no tiene servidor propio. El desarrollador no recibe tus datos.</p>
 <h3>Qué se envía y adónde</h3>
 <p>OpenRouter (openrouter.ai): el título y el texto de la página, el vídeo o el PDF, tus respuestas de «Sobre mí», las preguntas de las métricas y tu clave de OpenRouter. Para las ideas clave y el chat, también tus preguntas y la conversación. Si el veredicto es «Ver solo las ideas clave», estas se solicitan justo después de la nota; puedes desactivarlo en «Ajustes». OpenRouter transmite el texto a las empresas en cuyos servidores funciona el modelo elegido.</p>
+<p>Publicaciones de LinkedIn y X, solo si activas «Puntuar publicaciones en redes sociales» y permites a Chrome acceder al sitio: el texto de la publicación visible en pantalla y de las dos siguientes va a OpenRouter solo, sin ningún clic, junto con tus respuestas de «Sobre mí», las preguntas de las métricas y tu clave de OpenRouter. No se envían el nombre del autor, los comentarios ni los datos de tu cuenta. La extensión no envía nada a la propia red social.</p>
 <p>Ollama Cloud (ollama.com), solo si eliges este servicio: los mismos datos para las ideas clave, el chat y la evaluación de materiales largos, y tu clave de Ollama.</p>
 <p>youtube-transcript.io, solo si eliges este método: el identificador del vídeo y tu clave de este servicio.</p>
 <p>YouTube: cuando la transcripción se obtiene sin clave, la solicita la propia página abierta del vídeo.</p>
@@ -118,6 +125,7 @@ h3 { margin: 28px 0 0; }
 <p>Las solicitudes a estos servicios usan HTTPS. Cómo conservan los datos recibidos se describe en sus propias políticas.</p>
 <h3>Qué se queda en el navegador</h3>
 <p>El texto de la página, las puntuaciones, las ideas clave y las conversaciones se guardan 5 días. Después se eliminan la próxima vez que se inicie Chrome o abras la ventana de la extensión.</p>
+<p>Las notas de las publicaciones se guardan hasta que se cierre Chrome. Los textos de las publicaciones no se guardan.</p>
 <p>Los ajustes, «Sobre mí», el registro de respuestas y los ejemplos se guardan hasta que los elimines.</p>
 <p>Las claves se guardan cifradas. Cada clave se envía únicamente a su servicio.</p>
 <p>Si eliminas la extensión, Chrome borra todos estos datos.</p>
@@ -125,18 +133,19 @@ h3 { margin: 28px 0 0; }
 <p>Solo para evaluar el material, crear las ideas clave y responder en el chat. Los datos no se venden ni se usan para publicidad ni para decisiones de crédito. El desarrollador no los lee ni puede hacerlo.</p>
 <p>El uso de la información recibida de las API de Google cumplirá la Política de datos de usuario de Chrome Web Store, incluidos los requisitos de uso limitado.</p>
 <h3>Cómo rechazarlo</h3>
-<p>Sin tu consentimiento, la extensión no lee ni envía nada. Para dejar de enviar datos, no pulses el icono o elimina la extensión. Si cambian los datos o la lista de servicios, la extensión volverá a pedir tu consentimiento.</p>
+<p>Sin tu consentimiento, la extensión no lee ni envía nada. Para dejar de enviar datos, desactiva la puntuación de publicaciones si la activaste y no pulses el icono, o elimina la extensión. Si cambian los datos o la lista de servicios, la extensión volverá a pedir tu consentimiento.</p>
 <h3>Preguntas</h3>
-<p>Escríbanos en la pestaña de asistencia de la página de la extensión en Chrome Web Store.</p>
+<p>Escríbenos en la pestaña de asistencia de la página de la extensión en Chrome Web Store.</p>
 </section>
 <section id="fr" lang="fr">
 <h2>Analyse du contenu: Politique de confidentialité</h2>
-<p>Mis à jour le 23 décembre 2026</p>
+<p>Mis à jour le 26 décembre 2026</p>
 <h3>En bref</h3>
-<p>L’extension vous aide à décider si une page mérite d’être lue. Pour cela, elle envoie le texte de la page à un service d’IA, mais seulement après votre accord et seulement quand vous cliquez sur l’icône ou sur un bouton.</p>
+<p>L’extension vous aide à décider si une page mérite d’être lue. Pour cela, elle envoie le texte de la page à un service d’IA, mais seulement après votre accord et seulement quand vous cliquez sur l’icône ou sur un bouton. Il y a une exception : la notation des publications des réseaux sociaux, que vous activez vous-même.</p>
 <p>L’extension n’a pas de serveur. Le développeur ne reçoit pas vos données.</p>
 <h3>Ce qui est envoyé, et à qui</h3>
 <p>OpenRouter (openrouter.ai) : le titre et le texte de la page, de la vidéo ou du PDF, vos réponses dans « À propos de moi », les questions des critères et votre clé OpenRouter. Pour les points clés et le chat, également vos questions et la conversation. Si le verdict est « Parcourir les points clés », ils sont demandés juste après la note ; vous pouvez le désactiver dans « Réglages ». OpenRouter transmet le texte aux entreprises dont les serveurs font fonctionner le modèle choisi.</p>
+<p>Les publications LinkedIn et X, seulement si vous activez « Noter les publications des réseaux sociaux » et autorisez Chrome à accéder au site : le texte d’une publication visible à l’écran et des deux suivantes part vers OpenRouter tout seul, sans clic, avec vos réponses dans « À propos de moi », les questions des critères et votre clé OpenRouter. Le nom de l’auteur, les commentaires et les données de votre compte ne sont pas envoyés. L’extension n’envoie rien au réseau social lui-même.</p>
 <p>Ollama Cloud (ollama.com), seulement si vous choisissez ce service : les mêmes données pour les points clés, le chat et l’évaluation des documents longs, ainsi que votre clé Ollama.</p>
 <p>youtube-transcript.io, seulement si vous choisissez cette méthode : l’identifiant de la vidéo et votre clé pour ce service.</p>
 <p>YouTube : lorsque la transcription est obtenue sans clé, c’est la page ouverte de la vidéo qui la demande.</p>
@@ -146,6 +155,7 @@ h3 { margin: 28px 0 0; }
 <p>Les requêtes à ces services passent par HTTPS. La conservation des données est décrite dans leurs propres politiques.</p>
 <h3>Ce qui reste dans le navigateur</h3>
 <p>Le texte de la page, les notes, les points clés et les conversations sont conservés 5 jours. Ils sont ensuite supprimés au prochain démarrage de Chrome ou à l’ouverture de la fenêtre de l’extension.</p>
+<p>Les notes des publications sont conservées jusqu’à la fermeture de Chrome. Leurs textes ne sont pas enregistrés.</p>
 <p>Les réglages, « À propos de moi », le journal des réponses et les exemples sont conservés jusqu’à ce que vous les supprimiez.</p>
 <p>Les clés sont conservées chiffrées. Chaque clé est envoyée uniquement à son service.</p>
 <p>Si vous supprimez l’extension, Chrome efface toutes ces données.</p>
@@ -153,7 +163,7 @@ h3 { margin: 28px 0 0; }
 <p>Uniquement à évaluer le document, à créer les points clés et à répondre dans le chat. Les données ne sont pas vendues et ne servent ni à la publicité ni à des décisions de crédit. Le développeur ne les lit pas et ne peut pas les lire.</p>
 <p>L’utilisation des informations reçues des API Google respectera le Règlement relatif aux données utilisateur du Chrome Web Store, y compris les exigences d’utilisation limitée.</p>
 <h3>Comment refuser</h3>
-<p>Sans votre accord, l’extension ne lit et n’envoie rien. Pour arrêter l’envoi, ne cliquez plus sur l’icône ou supprimez l’extension. Si les données ou la liste des services changent, l’extension vous redemandera votre accord.</p>
+<p>Sans votre accord, l’extension ne lit et n’envoie rien. Pour arrêter l’envoi, désactivez la notation des publications si vous l’avez activée et ne cliquez plus sur l’icône, ou supprimez l’extension. Si les données ou la liste des services changent, l’extension vous redemandera votre accord.</p>
 <h3>Questions</h3>
 <p>Écrivez-nous dans l’onglet d’assistance de la page de l’extension sur le Chrome Web Store.</p>
 </section>
